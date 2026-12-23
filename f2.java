@@ -1,6 +1,6 @@
 Class f2{
     public static void main(String[] args)
     {
-        System.out.println("divyanka raj")
+        System.out.println("divyanka raj hello")
     }
 }
